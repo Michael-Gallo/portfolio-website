@@ -20,6 +20,11 @@
   margin-top: 2rem;
 }
 
+.blog-post-body h2 {
+  font-size: 1.17em;
+  margin-bottom: 1em;
+}
+
 .blog-post-body code {
   background: rgba(0, 0, 0, 0.06);
   border-radius: 4px;

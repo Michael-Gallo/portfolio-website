@@ -9,7 +9,7 @@ tags:
 
 I switched to [ProtonMail](https://proton.me/) 6 years ago, seeking privacy and a way to De-Google my life.  For most of that time, I was a happy customer. Over time I started exploring the entire Proton suite and realized that none of it was for me.  
 
-### Maximum Privacy means Low Interoperability
+## Maximum Privacy means Low Interoperability
 Proton's main selling point is privacy, what I didn't realize six years ago was the price that privacy comes at. The internet runs on open standards like IMAP and CalDAV that make it so we can choose our own applications and commingle. What you don't realize when you switch to Proton, is that you are putting up a barrier in the way of interoperability.
 
 I, like many people, have multiple email accounts, not all managed by me (a school email, for example). Naturally I want a unified way to manage them and their notifications, which inherently requires a third party app. Proton has a [bridge](https://proton.me/mail/bridge) program you can use on desktop to work with third party apps, but it's enough hassle where I never used it and just managed all ProtonMail on their website. On mobile, there is no bridge so you must run multiple apps. 
@@ -17,7 +17,7 @@ I, like many people, have multiple email accounts, not all managed by me (a scho
 It is a similar issue with their calendar, Proton does [not support CalDAV](https://protonmail.uservoice.com/forums/284483-proton-mail-calendar/suggestions/49566101-caldav). What this means is that you absolutely must use Proton Calendar to properly respond to invitations. I do in-principle want to be able to use third party calendar programs, but I do not know enough about the domain to know if there's a hard engineering trade-off between lock-in and security that Proton is forced to make here. What I know for certain is this: Proton Calendar is not fit for purpose, and that is fully in Proton's control to fix. Which brings me to- 
 
 
-### Missing Basic Features
+## Missing Basic Features
 Proton has a well-established pattern of releasing software without table-stakes features before moving on to the next thing.
 
 Proton Calendar is missing incredibly basic functionality. Built into the iCalendar specification is a [Exception Date](https://datatracker.ietf.org/doc/html/rfc5545#section-3.8.5.1) property that lets you say no to a single recurrence of an event. For some god-forsaken reason, Proton Calendar does not support this. I was put in the awkward situation where someone invited me to a recurring event, I needed to decline a single recurrence, and I had no way to communicate that I would not show up other than to decline all recurrences until the end of time. I don't know of any other calendar app that's missing this feature, and it's fundamentally incredibly simple functionality. Since people naturally send calendar invites to your email and expect you to RSVP from there, this problem can't even be seen as isolated to their calendar product, it infects their mail service as well.
@@ -31,7 +31,7 @@ I had a similar feeling when testing out Proton Pass. I use the keyboard for eve
 Proton Drive, 4 years post-release, is still missing Linux support, although they've announced a [rework yesterday to make it possible](https://proton.me/blog/drive-sdk-june-2026).  Proton openly touts privacy as a "human right", but somehow that doesn't translate to supporting the only home-user operating system that's built to respect it. 
 
 
-### Moving On - Finding Solid Operators
+## Moving On - Finding Solid Operators
 
 Moving away from Proton, I was looking less for companies with one specific selling point and more for companies who have an all-around outstanding reputation for being solid operators.
 

@@ -3,14 +3,14 @@
   <div class="section">
     <div class="container">
       <p class="mb-4"><a href="{{ .Site.Home.RelPermalink }}" class="btn btn-primary btn-round">Back to portfolio</a></p>
-      <div class="h4 text-center mb-4 title">{{ .Title }}</div>
+      <h1 class="h4 text-center mb-4 title">{{ .Title }}</h1>
 
       {{ if .Pages }}
         {{ range .Pages }}
         <article class="card">
           <div class="card-body">
             <p class="category">{{ .Date.Format "January 2, 2006" }}</p>
-            <h1 class="h4 mt-0 title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h1>
+            <h2 class="h4 mt-0 title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
             <p>{{ .Description }}</p>
             {{ with .Params.tags }}
             <p class="blog-tags">
