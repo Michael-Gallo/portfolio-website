@@ -54,5 +54,5 @@ Connect this repo to Cloudflare Pages with:
 
 - **Build command:** `hugo --minify --gc`
 - **Output directory:** `public`
-- **Environment variable:** `HUGO_VERSION = 0.163.3`
+- **Environment variable:** `HUGO_VERSION = 0.172.2`
 - **Branch:** `master`
