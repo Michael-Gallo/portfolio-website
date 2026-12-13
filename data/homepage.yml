@@ -45,6 +45,12 @@ experiences:
   - dates: July 2021 – Present
     company: Accenture
     roles:
+      - title: Principal Software Engineer, Telecom Payments
+        dates: August 2026 – Present
+        description:
+          - "Designed MySQL schemas and Go REST APIs to improve reporting resiliency for a Dockerized, Kubernetes-based telecommunications payment system."
+          - "Tracked unsent payment changes in export-status tables and delivered them to a reporting loader through AWS SQS queues, replacing webhooks that permanently lost failed updates so customer service could confirm payments."
+          - "Built a rules-based obfuscation package for the vault database that masked credit card numbers and stripped unrecognized JSON fields before sensitive data reached the reporting loader."
       - title: Tech Lead, GraphQL Data Mesh
         dates: April 2026 – August 2026
         description:
