@@ -14,10 +14,10 @@
           </div>
           <div class="container">
             <div class="content-center">
-              <div class="cc-profile-image"><a href="#"><img src="{{ "images/profile-180.webp" | relURL }}" srcset="{{ "images/profile-180.webp" | relURL }} 180w, {{ "images/profile-360.webp" | relURL }} 360w" sizes="180px" width="180" height="180" fetchpriority="high" decoding="async" alt="Michael Gallo"></a></div>
-              <div class="h2 title">Michael Anthony Gallo</div>
+              <div class="cc-profile-image"><img src="{{ "images/profile-180.webp" | relURL }}" srcset="{{ "images/profile-180.webp" | relURL }} 180w, {{ "images/profile-360.webp" | relURL }} 360w" sizes="180px" width="180" height="180" fetchpriority="high" decoding="async" alt="Michael Gallo"></div>
+              <h1 class="h2 title">Michael Anthony Gallo</h1>
               <p class="category text-white">Senior Software Engineer</p>
-              <a href="{{ "images/Michael-Gallo-Resume.pdf" | relURL }}" class="btn btn-primary mr-2">Resume</a>
+              <a href="{{ "images/Michael-Gallo-Resume.pdf" | relURL }}" class="btn btn-primary mr-2">Resume (PDF)</a>
             </div>
           </div>
         </div>
@@ -29,7 +29,7 @@
           <div class="row">
             <div class="col-lg-6 col-md-12">
               <div class="card-body">
-                <div class="h4 mt-0 title">About</div>
+                <h2 class="h4 mt-0 title">About</h2>
                 <p>I am Michael Gallo, a senior software engineer and technical lead building backend platforms
                   and developer tools in Go and Python. My work includes a federated GraphQL platform
                   serving a major bank and e-commerce automation that supported 400% YoY company growth.
@@ -39,7 +39,7 @@
             </div>
             <div class="col-lg-6 col-md-12">
               <div class="card-body">
-                <div class="h4 mt-0 title">Basic Information</div>
+                <h2 class="h4 mt-0 title">Basic Information</h2>
                 <div class="row mt-3">
                   <div class="col-sm-4"><strong class="text-uppercase">Location:</strong></div>
                   <div class="col-sm-8">Arlington, VA</div>
@@ -72,7 +72,7 @@
     </div>
     <div class="section" id="skill">
       <div class="container">
-        <div class="h4 text-center mb-4 title">Professional Skills</div>
+        <h2 class="h4 text-center mb-4 title">Professional Skills</h2>
         <div class="card">
           <div class="card-body">
             <div class="skill-groups">
@@ -95,7 +95,7 @@
       <div class="container">
         <div class="row">
           <div class="col-md-6 ml-auto mr-auto">
-            <div class="h4 text-center mb-4 title">Portfolio</div>
+            <h2 class="h4 text-center mb-4 title">Portfolio</h2>
           </div>
         </div>
         <div class="tab-content gallery mt-5">
@@ -105,9 +105,9 @@
               <div class="col-12 col-md-6 mb-4">
                 <div class="cc-porfolio-image img-raised">
                   <a href="{{ .url }}" target="_blank" rel="noopener">
-                    <figure class="cc-effect"><img{{ with .image_class }} class="{{ . }}"{{ end }} src="{{ printf "images/%s" .image | relURL }}"{{ with .image_srcset }} srcset="{{ range $i, $entry := . }}{{ if $i }}, {{ end }}{{ printf "images/%s" $entry.src | relURL }} {{ $entry.width }}w{{ end }}"{{ end }}{{ with .image_sizes }} sizes="{{ . }}"{{ end }} width="{{ .image_width }}" height="{{ .image_height }}" decoding="async" alt="{{ .image_alt }}">
+                    <figure class="cc-effect"><img{{ with .image_class }} class="{{ . }}"{{ end }} src="{{ printf "images/%s" .image | relURL }}"{{ with .image_srcset }} srcset="{{ range $i, $entry := . }}{{ if $i }}, {{ end }}{{ printf "images/%s" $entry.src | relURL }} {{ $entry.width }}w{{ end }}"{{ end }}{{ with .image_sizes }} sizes="{{ . }}"{{ end }} width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async" alt="{{ .image_alt }}">
                       <figcaption>
-                        <div class="h4">{{ .name }}</div>
+                        <h3 class="h4">{{ .name }}</h3>
                         <p>{{ .description }}</p>
                       </figcaption>
                     </figure>
@@ -122,14 +122,14 @@
     </div>
     <div class="section" id="experience">
       <div class="container cc-experience">
-        <div class="h4 text-center mb-4 title">Work Experience</div>
+        <h2 class="h4 text-center mb-4 title">Work Experience</h2>
         {{ range hugo.Data.homepage.experiences }}
         <div class="card">
           <div class="row">
             <div class="col-md-3 bg-primary">
               <div class="card-body cc-experience-header">
                 <p>{{ .dates }}</p>
-                <div class="h5">{{ .company }}</div>
+                <h3 class="h5">{{ .company }}</h3>
               </div>
             </div>
             <div class="col-md-9">
@@ -137,7 +137,7 @@
                 {{ with .roles }}
                   {{ range . }}
                   <div class="cc-experience-role">
-                    <div class="h5">{{ .title }}</div>
+                    <h4 class="h5">{{ .title }}</h4>
                     <p class="cc-experience-role-dates">{{ .dates }}</p>
                     <ul class="cc-experience-bullets">
                       {{ range .description }}<li>{{ . }}</li>{{ end }}
@@ -145,7 +145,7 @@
                   </div>
                   {{ end }}
                 {{ else }}
-                  <div class="h5">{{ .title }}</div>
+                  <h4 class="h5">{{ .title }}</h4>
                   <ul class="cc-experience-bullets">
                     {{ range .description }}<li>{{ . }}</li>{{ end }}
                   </ul>
@@ -158,13 +158,13 @@
       </div>
     </div>
     <div class="section" id="certifications">
-      <div class="h4 text-center mb-4 title">Certifications</div>
-      <div class="container" style="max-width: 50%;">
+      <h2 class="h4 text-center mb-4 title">Certifications</h2>
+      <div class="container certifications-container">
         <div class="row justify-content-center">
           {{ range hugo.Data.homepage.certifications }}
           <div class="col-md-6 col-lg-4 col-sm-6 mb-4">
             <a href="{{ .url }}" target="_blank" rel="noopener">
-              <img src="{{ printf "images/%s" .image | relURL }}" class="img-fluid" width="{{ .image_width }}" height="{{ .image_height }}" alt="{{ .alt }}">
+              <img src="{{ printf "images/%s" .image | relURL }}" class="img-fluid" width="{{ .image_width }}" height="{{ .image_height }}" loading="lazy" decoding="async" alt="{{ .alt }}">
             </a>
           </div>
           {{ end }}

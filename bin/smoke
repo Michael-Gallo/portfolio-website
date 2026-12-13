@@ -41,6 +41,12 @@ assert_contains public/index.html "skill-groups"
 assert_not_contains public/index.html "progress-bar"
 assert_not_contains public/index.html "aria-valuenow"
 assert_not_contains public/index.html "proficiency"
+assert_contains public/index.html "<h1"
+assert_contains public/index.html "application/ld+json"
+assert_contains public/index.html "integrity="
+assert_not_contains public/index.html "Creative CV. All rights"
+assert_contains public/404.html "noindex"
+assert_contains public/_headers "Content-Security-Policy"
 assert_exists public/images/Michael-Gallo-Resume.pdf
 assert_exists public/blog/why-leave-proton/index.html
 assert_contains public/blog/why-leave-proton/index.html "ProtonMail"

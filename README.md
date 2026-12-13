@@ -18,6 +18,10 @@ hugo --minify --gc
 
 Output goes to `public/`. Run `bin/smoke` to build and verify key pages.
 
+## Styles and Scripts
+
+CSS and JavaScript live in `assets/` and are minified and fingerprinted at build time, so `static/_headers` can cache `/css/*` and `/scripts/*` as immutable. The Content Security Policy in `static/_headers` allows only same-origin scripts and styles, so avoid inline `style` attributes and inline scripts.
+
 ## Blog Posts
 
 Create a post:
